@@ -1,6 +1,6 @@
 # Fale Conosco — Faculdade Horizonte
 
-Página de contato de uma faculdade fictícia, desenvolvida com **HTML, CSS e JavaScript puros** (sem frameworks). O projeto começou como um exercício de front-end para praticar marcação semântica, estilização responsiva e interatividade básica.
+Página de contato de uma faculdade fictícia, desenvolvida com **HTML, CSS e JavaScript puros** (sem frameworks). O projeto começou como um exercício de Frontend para praticar marcação semântica, estilização responsiva e interatividade básica.
 
 🔗 **Demonstração:** https://eumarllonlrn.github.io/formulario-contato-faculdade/
 
@@ -85,7 +85,7 @@ Não é preciso instalar nada:
 
 ## Próximos passos
 
-- [ ] Enviar os dados para um backend real ou um serviço de formulários (ex.: Formspree)
+- [ ] Enviar os dados para um Backend real ou um serviço de formulários (ex.: Formspree)
 - [x] Adicionar modo escuro com `prefers-color-scheme`
 - [x] Vincular as mensagens de erro aos campos com `aria-describedby`
 - [x] Colocar o grupo de chips em um `<fieldset>` próprio
